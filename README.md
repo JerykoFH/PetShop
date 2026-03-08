@@ -1,4 +1,28 @@
-# PetShop Laragon/Laravel Application
+# PetShop Laravel Application
+
+Aplikasi **PetShop berbasis Laravel** yang menyediakan fitur manajemen produk, pemesanan, pembayaran, dan sistem OTP untuk autentikasi pengguna.
+
+---
+
+## 👨‍💻 Project Contributors
+
+Project ini dikerjakan oleh 3 orang:
+
+- **Valentino Hose**
+- **Yosua Juswandiputra**
+- **Jeryko Farelin Heliandra**
+
+---
+
+## 📌 Deskripsi Project
+
+Aplikasi ini dikembangkan menggunakan **Laravel Framework** dengan integrasi beberapa teknologi seperti:
+
+- Laravel (Backend Framework)
+- MySQL (Database)
+- React (Frontend Library)
+- Xendit (Payment Gateway)
+- OTP Email Verification
 
 Dokumentasi ini dibuat untuk memandu Anda dalam melakukan setup project ini dari awal (Start from Scratch), mulai dari konfigurasi Environment, Database, hingga menjalankan aplikasi.
 
